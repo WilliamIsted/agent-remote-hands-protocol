@@ -128,7 +128,7 @@ The agent repo's CI fetches submodules and runs `python Tools/gen.py`; the pin u
 
 ## Where design proposals live
 
-Long-form proposals (RFC-shaped, pre-implementation) live as GitHub issues tagged `enhancement`. Cross-cutting design that spans agent + protocol lives in the Overview repo's `Documents/Overview/Planning/` directory (in the user's local Overview workspace).
+Long-form proposals (RFC-shaped, pre-implementation) live as GitHub issues tagged `enhancement`. Cross-cutting design that spans agent + protocol lives in the Overview repo's `Overview/Planning/` directory (in the user's local Overview workspace).
 
 If a proposal lands and ships, the contract moves into `spec/verbs/common/<verb>.json` or `spec/verbs/windows/<verb>.json` (or `spec/framing/*.md` for framing-level changes); the rendered `dist/` follows automatically. Issue and Overview-side notes stay as record of what was considered and why.
 
